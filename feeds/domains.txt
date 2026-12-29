@@ -428,3 +428,4 @@ land.k8n8.shop
 pdcore01.com
 qd.scriptcachehub.com
 cafedvita.com
+*.d3hrborjappnwb.amplifyapp.com
